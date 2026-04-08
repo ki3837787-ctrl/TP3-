@@ -1,0 +1,87 @@
+.hot{
+    display: flex;
+    
+ 
+}
+.container{
+    background-image:linear-gradient( rgb(73, 248, 175));
+    height: 700px;
+    width: 280px;
+    margin: 0;
+    border-width: medium;
+    border-radius: 30px;
+   clip-path: polygon(0% 0%, 70% 0%, 100% 20%, 100% 100%,0% 100%);
+  
+    img{
+     width: 120px;
+     height:120px;
+     border-radius: 50%;
+     margin: 10;
+   
+    }
+    .ouh{
+        margin: 10;
+    }
+    .gom{
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    h1{
+        color: #050505;
+       
+    }
+    #alo{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-decoration:underline wavy rgb(226, 157, 29);
+    }
+    ul{
+        
+        color: rgb(24, 22, 21);
+        font-size: 17px;
+        font-family:fantasy;
+        text-decoration: underline 3px;
+       
+    }
+}
+
+.bayd{
+
+    
+    
+     background-image:linear-gradient(to bottom,rgb(255, 255, 255) 30%,rgb(6, 177, 207) 70% );  
+     .W{
+        color: black;
+        margin: 16px 10px;
+        font-size: 50px;
+        font-family:serif;
+        font-style: italic;
+        background: linear-gradient(to top,rgb(16, 21, 26)75%,rgb(123, 228, 231)25%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+     
+    
+   
+    #lok{
+        margin: 10;
+        text-shadow: 1px 0.5px ;
+        border-radius: 30px;
+        box-shadow: 20px 15px 10px rgb(100, 100, 97);
+        font-size: 16px;
+        
+    }
+    h2{
+        margin: 10;
+        text-decoration:underline wavy;
+        
+    }
+    p{
+        margin: 10px;
+        font-family: monospace;
+        text-shadow: 1px 0.5px ;
+        font-size: 16px;
+         border-radius: 40px;
+        box-shadow: 20px 15px 10px rgb(255, 255, 255);
+    }
+   
+}
